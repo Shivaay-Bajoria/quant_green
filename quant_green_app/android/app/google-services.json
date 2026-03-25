@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1008463015750",
+    "project_id": "quantgreen",
+    "storage_bucket": "quantgreen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008463015750:android:25b5492611ea69ae89bf47",
+        "android_client_info": {
+          "package_name": "com.example.quant_green_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1008463015750-g0ta1g9lojm2u7nqso4ml8t122a7bort.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfg-6meYtpEMvd20Z3RvBvTYye3Q4jwEI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1008463015750-g0ta1g9lojm2u7nqso4ml8t122a7bort.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

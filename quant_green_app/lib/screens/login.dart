@@ -2,7 +2,7 @@ import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
-import 'package:quant_green_app/screens/dashboard.dart';
+import 'package:quant_green_app/screens/main_screen.dart';
 import 'package:quant_green_app/theme/app_theme.dart';
 
 class LoginScreen extends StatelessWidget {
@@ -103,7 +103,7 @@ class LoginScreen extends StatelessWidget {
                       Navigator.pushReplacement(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => const DashboardScreen(),
+                          builder: (context) => const MainScreen(),
                         ),
                       );
                     },
@@ -132,7 +132,7 @@ class LoginScreen extends StatelessWidget {
                       Navigator.pushReplacement(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => const DashboardScreen(),
+                          builder: (context) => const MainScreen(),
                         ),
                       );
                     },
